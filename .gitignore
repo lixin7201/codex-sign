@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual env
+.venv/
+venv/
+
+# Build artifacts
+build/
+dist/
+*.spec.bak
+
+# macOS
+.DS_Store
+
+# Local runtime outputs / secrets
+codex_tokens/
+ak.txt
+rk.txt
+registered_accounts.txt
+*.log
+.env
